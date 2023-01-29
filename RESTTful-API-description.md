@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+The movie rating system Web API offers information about different movies and their ratings based on user made reviews as well as functionalities for managing these reviews. A user logged in with appropriate credentials can post their reviews in the rating system and anyone can view these reviews without the need to log in to the system. The movies can also be filtered by their genre to help users find more movies they might be interested in. The API itself could for example be used as a part of a library system or an online store.
 
 ---
 
@@ -137,7 +137,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| Set up / Overview | Henna Ojala | 1h | 
 |||| 
 |||| 
 |||| 

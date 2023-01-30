@@ -107,7 +107,10 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+One client that could use the API would be a webpage that displays movies with their related information and different reviews that were given to the movie. The details of movies and reviews are fetched from the API when they are displayed.
+
+A service could be a recommendation system where the system looks at which movies were rated high and low by the user or users with similar likes to determine which movies to recommend to the user. The service requests the movies and the reviews from the API before calculating the recommendations for the user.
+
 
 
 
@@ -128,8 +131,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ---
 
 
+The New York Times has a movie API which allows a client to find movie reviews that have been published in The New York Times newspaper. The API has four types of resources: Movie critics, reviews, multimedia which is an image of the movie or the critic, and links which are the URLs of the reviews. 
 
-:pencil2: *Write your text here*
+The API is classified as RESTful because it consists of resources and methods to access these resources. 
 
 ---
 

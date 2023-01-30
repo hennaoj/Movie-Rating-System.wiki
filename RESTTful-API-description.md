@@ -143,6 +143,7 @@ The API is classified as RESTful because it consists of resources and methods to
 |:------: |:----------:|:----------------:|
 | Set up / Overview | Henna Ojala | 1h | 
 | Main concepts |Joona Meriläinen| 1h | 
+| API uses, Related work |Joonas Sutinen| 1h | 
 |||| 
 |||| 
 |||| 

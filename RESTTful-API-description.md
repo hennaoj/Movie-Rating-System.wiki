@@ -89,7 +89,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-The API allows users to post or view movie reviews. The system has a list of movies. Each movie has a name, a release year, genres, a rating, etc. Movies can be viewed sorted based on their rating scores with an option to filter them by genre as well. Users have their own profiles by which they are able to post reviews for the movies. A profile contains basic information such as a name and the created reviews. A review contains a rating score, an optional written review and the name of the user behind all of it. The review also have a like/dislike feature which allows other users to rate the helpfulness of each review.
+The API allows users to post and view movie reviews. The system has a list of movies. Each movie has a name, a release year, genres, a rating, reviews, etc. A genre less surprisingly describes a movie genre and lists the movies that are linked to it. Users have their own profiles which allow access for them to post reviews. A profile contains some basic information such as a name and information about the reviews they have left. A review contains a rating score that contributes to the overall rating of the respective movie, along with an optional written review and the name of the user behind the review. A review also has a like/dislike feature which allows other users to rate the helpfulness of each review.
 
 ---
 

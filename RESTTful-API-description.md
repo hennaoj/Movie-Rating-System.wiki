@@ -138,7 +138,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Set up / Overview | Henna Ojala | 1h | 
-|||| 
+| Main concepts |Joona Meriläinen| 1h | 
 |||| 
 |||| 
 |||| 

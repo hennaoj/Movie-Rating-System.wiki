@@ -91,7 +91,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | director | string | max. 64 characters |  |  |  | 
 | leading_actors | list of strings | max. 64 characters |  |  |  | 
 | genres | list of strings | "action", "comedy", "drama", "fantasy", "horror", "mystery", "romance", "thriller" | genres the movie belongs to |  |  |
-| reviews | | | | | |
 
 **Review**
 

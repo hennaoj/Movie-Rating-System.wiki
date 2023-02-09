@@ -77,7 +77,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-(models not finished yet!)
+(tables not finished yet!)
 
 **Movie**
 

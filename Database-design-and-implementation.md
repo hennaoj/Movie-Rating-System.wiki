@@ -109,7 +109,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | id | integer |  |  | | primary key | 
 | username | string | max. 32characters |  | unique, not null |  |
 | age | integer |  |  | not null |  |
-| gender | string | "male", "female", "other" |  | not null |  |
+| gender | integer | 1 = "male", 2 = "female", 3 = "other" |  | not null |  |
 | account_creation_date | date |  | Date when the user profile was created |  |  |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*

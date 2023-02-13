@@ -131,6 +131,8 @@ The Genre model simply holds the name of a genre and the model is used in popula
 
 **Relation diagram**
 
+The black arrows in the relation diagram represent the many-to-many and one-to-many relations between the different database tables.
+
 ![](https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/relation_diagram.png)
 
 ---
@@ -172,7 +174,7 @@ The Genre model simply holds the name of a genre and the model is used in popula
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| Database Tables | Henna Ojala | 1h | 
+| Database Descriptions, Tables and Relation Diagram | Henna Ojala | 2.5h | 
 | Updated wiki tables and created three scripts | Joona Meriläinen | 4h | 
 | Added more functionality to the database | Joonas Sutinen | 4h | 
 |||| 

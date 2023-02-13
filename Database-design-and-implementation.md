@@ -96,6 +96,7 @@ The Genre model simply holds the name of a genre and the model is used in popula
 | title | string | max. 64 characters | Title of the movie | unique |  |
 | year | integer |  | Release year |  |  |
 | description | string | max. 256 characters | Short description/summary of the movie |  |  |
+| average rating | float |  | Average rating from all the reviews given to the movie |  |  |
 
 **Review**
 

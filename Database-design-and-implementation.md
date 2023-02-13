@@ -83,7 +83,7 @@ The Movie model holds basic information about a movie - it's title, release year
 
 The User model includes user information, such as the username, user creation date, age and gender. Users have a one-to-many relationship with the reviews they have made.
 
-The Review model includes an integer rating between 1 and 5, a possible written comment limited to 256 characters and the date the review was created. It also holds the movie_id and user_id foreign keys that connect it to the respective movie and user.
+The Review model includes an integer rating between 1 and 5, a possible written comment limited to 512 characters and the date the review was created. It also holds the movie_id and user_id foreign keys that connect it to the respective movie and user.
 
 The Genre model simply holds the name of a genre and the model is used in populating the Movie model's genre information.
 
@@ -93,9 +93,9 @@ The Genre model simply holds the name of a genre and the model is used in popula
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 | id | integer |  |  | | primary key | 
-| title | string | max. 64 characters | Title of the movie | unique |  |
-| release_year | integer |  | Release year |  |  |
-| description | string | max. 256 characters | Short description/summary of the movie |  |  |
+| title | string | max. 64 characters | Title of the movie | not null, unique |  |
+| release_year | integer |  | Release year | not null |  |
+| description | string | max. 512 characters | Short description/summary of the movie |  |  |
 | average_rating | float |  | Average rating from all the reviews given to the movie |  |  |
 
 **Review**
@@ -105,8 +105,8 @@ The Genre model simply holds the name of a genre and the model is used in popula
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 | id | integer |  |  |  | primary key | 
 | rating | integer | integer values between 1-5 |  | not null |  |
-| comment | string | max. 256 characters | Written review |  |  |
-| date | date |  | Review creation date |  |  |
+| comment | string | max. 512 characters | Written review |  |  |
+| date | date |  | Review creation date | not null |  |
 | movie_id | integer |  |  | not null | Foreign key referring to the movie table (movie.id) |
 | user_id | integer |  |  | not null | Foreign key referring to the user table (user.id) |
 
@@ -127,7 +127,7 @@ The Genre model simply holds the name of a genre and the model is used in popula
 | username | string | max. 32 characters |  | unique, not null |  |
 | age | integer |  |  | not null |  |
 | gender | integer | 1 = "male", 2 = "female", 3 = "other" (Inspired by ISO/IEC 5218) |  | not null |  |
-| account_creation_date | date |  | Date when the user profile was created |  |  |
+| account_creation_date | date |  | Date when the user profile was created | not null |  |
 
 **Relation diagram**
 

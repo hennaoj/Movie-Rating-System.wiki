@@ -105,6 +105,14 @@ Movies have many-to-many relationship with genres. Movies also have one-to-many 
 | movie_id | integer |  |  | not null | Foreign key referring to the movie table (movie.id) |
 | user_id | integer |  |  | not null | Foreign key referring to the user table (user.id) |
 
+**Genre**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+| id | integer |  |  | | primary key | 
+| name | string | max. 32 characters | Name of the genre | unique, not null |  |
+
 **User**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|

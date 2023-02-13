@@ -84,37 +84,33 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-| id | integer |  |  | unique, not null, auto-generated | primary key | 
-| title | string | max. 64 characters |  |  |  |
-| release_date | date |  |  |  |  |
+| id | integer |  |  | | primary key | 
+| title | string | max. 64 characters | Title of the movie | unique |  |
+| year | integer |  | Release year |  |  |
 | description | string | max. 256 characters | Short description/summary of the movie |  |  |
-| director | string | max. 64 characters |  |  |  | 
-| leading_actors | list of strings | max. 64 characters |  |  |  | 
-| genres | list of strings | "action", "comedy", "drama", "fantasy", "horror", "mystery", "romance", "thriller" | genres the movie belongs to |  |  |
 
 **Review**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-| id | integer |  |  | unique, not null, auto-generated | primary key | 
+| id | integer |  |  |  | primary key | 
 | rating | integer | integer values between 1-5 |  | not null |  |
-| review_text | string | max. 256 characters |  |  |  |
-| author | string | max. 16 characters | username of the user who added the review |  |  |
-| date | date |  |  |  |  |
-| movie_id | integer |  |  | not null | foreign key referring to the movie table (movie.id) |
-| user_id | integer |  |  | not null | foreign key referring to the user table (user.id) |
+| comment | string | max. 256 characters | Written review |  |  |
+| date | date |  | Review creation date |  |  |
+| movie_id | integer |  |  | not null | Foreign key referring to the movie table (movie.id) |
+| user_id | integer |  |  | not null | Foreign key referring to the user table (user.id) |
 
 **User**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-| id | integer |  |  | unique, not null, auto-generated | primary key | 
-| username | string | max. 16 characters |  | unique, not null |  |
-| age | integer | integer values between 0-120 |  |  |  |
-| gender | string | "male", "female", "other" |  | |  |
-| creation_date | date |  | the date when the user was created/added to the database |  |  |
+| id | integer |  |  | | primary key | 
+| username | string | max. 32characters |  | unique, not null |  |
+| age | integer |  |  | not null |  |
+| gender | string | "male", "female", "other" |  | not null |  |
+| account_creation_date | date |  | Date when the user profile was created |  |  |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 

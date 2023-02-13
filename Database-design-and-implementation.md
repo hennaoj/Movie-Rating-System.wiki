@@ -173,6 +173,7 @@ The Genre model simply holds the name of a genre and the model is used in popula
 |:------: |:----------:|:----------------:|
 | Database Tables | Henna Ojala | 1h | 
 | Updated wiki tables and created three scripts | Joona Meriläinen | 4h | 
+| Added more functionality to the database | Joonas Sutinen | 4h | 
 |||| 
 |||| 
 |||| 

@@ -166,7 +166,7 @@ Movies have many-to-many relationship with genres. Movies also have one-to-many 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Database Tables | Henna Ojala | 1h | 
-| Updated Tables and created database.py | Joona Meriläinen | 3h | 
+| Updated wiki tables and created three scripts | Joona Meriläinen | 4h | 
 |||| 
 |||| 
 |||| 

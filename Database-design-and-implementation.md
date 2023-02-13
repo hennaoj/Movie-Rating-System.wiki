@@ -77,6 +77,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
+The database consists of movies, genres, reviews and users.
+
+Movies have many-to-many relationship with genres. Movies also have one-to-many relationship with reviews. Users have one-to-many relationship with the reviews they have made.
+
 (tables not finished yet!)
 
 **Movie**
@@ -109,7 +113,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | id | integer |  |  | | primary key | 
 | username | string | max. 32 characters |  | unique, not null |  |
 | age | integer |  |  | not null |  |
-| gender | integer | 1 = "male", 2 = "female", 3 = "other" |  | not null |  |
+| gender | integer | 1 = "male", 2 = "female", 3 = "other" (Inspired by ISO/IEC 5218) |  | not null |  |
 | account_creation_date | date |  | Date when the user profile was created |  |  |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
@@ -154,7 +158,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Database Tables | Henna Ojala | 1h | 
-|||| 
+| Updated Tables and created database.py | Joona Meriläinen | 3h | 
 |||| 
 |||| 
 |||| 

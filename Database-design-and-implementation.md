@@ -107,7 +107,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 | id | integer |  |  | | primary key | 
-| username | string | max. 32characters |  | unique, not null |  |
+| username | string | max. 32 characters |  | unique, not null |  |
 | age | integer |  |  | not null |  |
 | gender | integer | 1 = "male", 2 = "female", 3 = "other" |  | not null |  |
 | account_creation_date | date |  | Date when the user profile was created |  |  |

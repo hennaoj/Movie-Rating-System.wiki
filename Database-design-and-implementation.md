@@ -128,7 +128,9 @@ The Genre model simply holds the name of a genre and the model is used in popula
 | gender | integer | 1 = "male", 2 = "female", 3 = "other" (Inspired by ISO/IEC 5218) |  | not null |  |
 | account_creation_date | date |  | Date when the user profile was created |  |  |
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+**Relation diagram**
+
+![](https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/relation_diagram.png)
 
 ---
 

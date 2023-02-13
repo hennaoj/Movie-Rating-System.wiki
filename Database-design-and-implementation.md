@@ -77,11 +77,15 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-The database consists of movies, genres, reviews and users.
+The database includes four models: Movie, Genre, Review and User.
 
-Movies have many-to-many relationship with genres. Movies also have one-to-many relationship with reviews. Users have one-to-many relationship with the reviews they have made.
+The Movie model holds basic information about a movie - it's title, release year and a description. Movies have a many-to-many relationship with the Genre model as one movie can belong to multiple genres and there can be multiple movies in one genre. Additionally, movie also has a one-to-many relationship with reviews, because a review always belongs to just one specific movie, but a movie can have multiple reviews.
 
-(tables not finished yet!)
+The User model includes user information, such as the username, user creation date, age and gender. Users have a one-to-many relationship with the reviews they have made.
+
+The Review model includes an integer rating between 1 and 5, a possible written comment limited to 256 characters and the date the review was created. It also holds the movie_id and user_id foreign keys that connect it to the respective movie and user.
+
+The Genre model simply holds the name of a genre and the model is used in populating the Movie model's genre information.
 
 **Movie**
 

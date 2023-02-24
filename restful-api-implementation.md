@@ -238,7 +238,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| Organizing project, creating movie resources | Henna Ojala | 2h | 
 |||| 
 |||| 
 |||| 

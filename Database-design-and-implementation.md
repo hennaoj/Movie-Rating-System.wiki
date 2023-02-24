@@ -133,7 +133,7 @@ The Genre model simply holds the name of a genre and the model is used in popula
 
 The black arrows in the relation diagram represent the many-to-many and one-to-many relations between the different database tables.
 
-![](https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/relation_diagram.png)
+
 
 ---
 

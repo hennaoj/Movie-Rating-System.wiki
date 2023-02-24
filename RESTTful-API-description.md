@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-The movie rating system Web API offers information about different movies and their ratings based on user made reviews as well as functionalities for managing these reviews. A user logged in with appropriate credentials can post their reviews in the rating system and anyone can view these reviews without the need to log in to the system. The movies can also be filtered by their genre to help users find more movies they might be interested in. The API itself could for example be used as a part of a library system or an online store.
+The movie rating system Web API offers information about different movies and their ratings based on user made reviews as well as functionalities for managing these reviews. Using appropriate authentication credentials, reviews can be added in the rating system and anyone can fetch these reviews without the need authenticate themselves. The movies can also be filtered by their genre to help people find more movies they might be interested in. The API itself could for example be used as a part of a library system or an online store.
 
 ---
 

@@ -93,7 +93,7 @@ The Genre model simply holds the name of a genre and the model is used in popula
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 | id | integer |  |  | | primary key | 
-| title | string | max. 64 characters | Title of the movie | not null, unique |  |
+| title | string | max. 64 characters | Title of the movie | not null |  |
 | release_year | integer |  | Release year | not null |  |
 | description | string | max. 512 characters | Short description/summary of the movie |  |  |
 | average_rating | float |  | Average rating from all the reviews given to the movie |  |  |

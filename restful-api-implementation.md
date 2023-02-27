@@ -239,7 +239,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Organizing project, creating movie resources | Henna Ojala | 2h | 
-|||| 
+| Movie/genre resource implementing, adding some schema restrictions | Henna Ojala | 1.5h | 
 |||| 
 |||| 
 

@@ -56,8 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+| MovieCollection       | "/api/movies/" |                      | GET, POST| x |
+| MovieItem       | "/api/movies/<int:movie>/" |                      || |
+| ReviewCollection       | "/api/movies/<int:movie>/reviews/" |                      | GET, POST | x |
+| ReviewItem       | "/api/movies/<int:movie>/reviews/<int:review>/" |                      |||
+| GenreCollection       | "/api/genres/" |                      | GET | x |
+| GenreItem       | "/api/genres/<int:genre>/" |                      || |
 
 ---
 

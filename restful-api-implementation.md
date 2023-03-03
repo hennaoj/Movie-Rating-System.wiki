@@ -242,8 +242,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| Organizing project, creating movie resources | Henna Ojala | 2h | 
-| Resource and json_schema implementation | Henna Ojala | 2h | 
+| Organizing project, creating resources | Henna Ojala | 2h | 
+| Resource and json_schema implementation | Henna Ojala | 2.5h | 
 |||| 
 |||| 
 

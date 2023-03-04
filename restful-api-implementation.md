@@ -244,7 +244,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 | Organizing project, creating resources | Henna Ojala | 2h | 
 | Resource and json_schema implementation | Henna Ojala | 2.5h | 
-|||| 
+| Updating project and README | Joona Meriläinen | 1.5 h | 
 |||| 
 
 

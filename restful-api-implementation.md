@@ -245,7 +245,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 | Organizing project, creating resources | Henna Ojala | 2h | 
 | Resource and json_schema implementation | Henna Ojala | 2.5h | 
 | Updating project and README | Joona Meriläinen | 1.5 h |
-| Reformatted the app to "application factory"-type implementation, Implemented unit tests, general improvements/fixes for resource methods| Joonas Sutinen | 6 h |  
+| Refactored the app to "application factory"-type implementation, Implemented unit tests, general improvements/fixes for resource methods| Joonas Sutinen | 6 h |  
 |||| 
 
 

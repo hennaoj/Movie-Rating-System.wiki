@@ -155,7 +155,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+Addressability is offered by having different unique URIs for the different resources. The URIs are named in such a way that they contain information about what object/resource they are related to. For example, the MovieCollection URI is of form "/api/movies/".
 
 ---
 

@@ -205,7 +205,13 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+The JSON schema for a movie requires the title and the release year, which must be an integer between 1888 (when the first movie was made) and 2023. Most of the fields are validated simply by checking that the value type is an integer or a sting when needed or an array in the case of movie genres.
+
+For a genre, the only validated and required field is the name, which there are no further restrictions to in the schema - other than the type being a string - because there are countless of genres people might classify movies in and we are not restricting these genres to just a selcted few.
+
+Reviews have a date property, which is not required, but nevertheless checked by using a regular expression fitting the Python datetime type. The rating of a review item must be an integer between 1 and 5 and it is the only required value for the review.
+
+For the user, the gender must be an integer between 1 and 3 and the age an integer between 0 and 130. The age limits were chosen rather randomly, the main aim being that an age can't be negative or anything too unrealistic.
 
 ---
 

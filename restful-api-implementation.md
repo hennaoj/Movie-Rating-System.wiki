@@ -159,6 +159,8 @@ Addressability is offered by having different unique URIs for the different reso
 
 A uniform interface is provided through the use of only four HTTP methods; GET, PUT, POST and DELETE. Each method is used for one clear purpose and the methods for each resource are used in a similar manner to one another. For example, the POST method for MovieCollection and for ReviewCollection are used for adding objects to their related tables.
 
+Statelessness of the API is ensured by the usage of an api-key. Modifications and additions to the database as well as information fetching are made through stateless requests that contain all the necessary information for carrying out the request.
+
 ---
 
 ## Extras

@@ -136,7 +136,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+By creating the unit tests and checking the coverage we were able to make sure that the handling of invalid requests works correctly. We created cases for all situation we could think of with good code coverage to make sure the api works as it should.
 
 ---
 

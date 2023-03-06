@@ -157,6 +157,8 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 Addressability is offered by having different unique URIs for the different resources. The URIs are named in such a way that they contain information about what object/resource they are related to. For example, the MovieCollection URI is of form "/api/movies/".
 
+A uniform interface is provided through the use of only four HTTP methods; GET, PUT, POST and DELETE. Each method is used for one clear purpose and the methods for each resource are used in a similar manner to one another. For example, the POST method for MovieCollection and for ReviewCollection are used for adding objects to their related tables.
+
 ---
 
 ## Extras

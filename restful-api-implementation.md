@@ -59,7 +59,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 | MovieCollection       | "/api/movies/" |                      | GET, POST| x |
 | MovieItem       | "/api/movies/<movie:movie>/" |                      | GET, PUT, DELETE | x |
 | ReviewCollection       | "/api/movies/<movie:movie>/reviews/" |                      | GET, POST | x |
-| ReviewItem       | "/api/movies/<movie:movie>/reviews/<int:review>/" |            GET, DELETE          || x |
+| ReviewItem       | "/api/movies/<movie:movie>/reviews/<int:review>/" |                    |  GET, DELETE  | x |
 | GenreCollection       | "/api/genres/" |                      | GET, POST | x |
 | GenreItem       | "/api/genres/<genre:genre>/" |                      | GET | x |
 

@@ -56,12 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-| MovieCollection       | "/api/movies/" |                      | GET, POST| x |
-| MovieItem       | "/api/movies/<movie:movie>/" |                      | GET, PUT, DELETE | x |
-| ReviewCollection       | "/api/movies/<movie:movie>/reviews/" |                      | GET, POST | x |
-| ReviewItem       | "/api/movies/<movie:movie>/reviews/<int:review>/" |                    |  GET, DELETE  | x |
-| GenreCollection       | "/api/genres/" |                      | GET, POST | x |
-| GenreItem       | "/api/genres/<genre:genre>/" |                      | GET | x |
+| MovieCollection       | "/api/movies/" |       Collection of the movies in the database               | GET, POST| x |
+| MovieItem       | "/api/movies/<movie:movie>/" |          Individual movie item          | GET, PUT, DELETE | x |
+| ReviewCollection       | "/api/movies/<movie:movie>/reviews/" |        Collection of all reviews belonging under a certain movie         | GET, POST | x |
+| ReviewItem       | "/api/movies/<movie:movie>/reviews/<int:review>/" |      Individual review belonging to a certain movie              |  GET, DELETE  | x |
+| GenreCollection       | "/api/genres/" |       Collection of all genres in the database              | GET, POST | x |
+| GenreItem       | "/api/genres/<genre:genre>/" |         Individual genre             | GET | x |
 
 ---
 
@@ -188,7 +188,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+We have implemented converters for the Movie, Review and Genre. At the moment the ReviewConverter is not in use because it caused some issues in fetching reviews for a given movie, so we might end up removing it altogether later.
 
 ---
 
@@ -252,10 +252,10 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| Organizing project, creating resources | Henna Ojala | 2h | 
-| Resource and json_schema implementation | Henna Ojala | 2.5h | 
+| Organizing project, creating resources | Henna Ojala | 2 h | 
+| Resource and json_schema implementation | Henna Ojala | 2.5 h | 
 | Updating project and README | Joona Meriläinen | 1.5 h |
 | Refactored the app to "application factory"-type implementation, Implemented unit tests, general improvements/fixes for resource methods| Joonas Sutinen | 6 h |  
-|||| 
+| Testing and updating the wiki | Henna Ojala | 3 h | 
 
 

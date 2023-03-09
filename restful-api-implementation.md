@@ -245,7 +245,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+POST methods require an API key in the header of the request. This makes it so that only permitted users are allowed to create content into the databse but anyone can fetch and read it.
 
 ---
 
@@ -257,6 +257,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 | Updating project and README | Joona Meriläinen | 1.5 h |
 | Refactored the app to "application factory"-type implementation, Implemented unit tests, general improvements/fixes for resource methods| Joonas Sutinen | 6 h |  
 | Testing and updating the wiki | Henna Ojala | 3 h |
-| Authentication and testing | Joona Meriläinen | 3 h | 
+| Authentication and testing | Joona Meriläinen | 3 h |
+| Updating wiki and demo preparation | Joona Meriläinen | 2 h |
 
 

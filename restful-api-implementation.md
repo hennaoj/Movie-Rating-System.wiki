@@ -57,11 +57,11 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 | MovieCollection       | "/api/movies/" |       Collection of the movies in the database               | GET, POST| x |
-| MovieItem       | "/api/movies/<movie:movie>/" |          Individual movie item          | GET, PUT, DELETE | x |
-| ReviewCollection       | "/api/movies/<movie:movie>/reviews/" |        Collection of all reviews belonging under a certain movie         | GET, POST | x |
-| ReviewItem       | "/api/movies/<movie:movie>/reviews/<int:review>/" |      Individual review belonging to a certain movie              |  GET, DELETE  | x |
+| MovieItem       | "/api/movies/{movie}/" |          Individual movie item          | GET, PUT, DELETE | x |
+| ReviewCollection       | "/api/movies/{movie}/reviews/" |        Collection of all reviews belonging under a certain movie         | GET, POST | x |
+| ReviewItem       | "/api/movies/{movie}/reviews/{review}/" |      Individual review belonging to a certain movie              |  GET, DELETE  | x |
 | GenreCollection       | "/api/genres/" |       Collection of all genres in the database              | GET, POST | x |
-| GenreItem       | "/api/genres/<genre:genre>/" |         Individual genre             | GET | x |
+| GenreItem       | "/api/genres/{genre}/" |         Individual genre             | GET | x |
 
 ---
 

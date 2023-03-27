@@ -127,5 +127,5 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |:------: |:----------:|:----------------:|
 |Pylint and pytest fixes|Joona Meriläinen|1h| 
 |Hypermedia and code improvements|Joona Meriläinen|2h| 
-|||| 
+| Hypermedia implementation/testing, other small updates | Henna Ojala | 3h | 
 |||| 

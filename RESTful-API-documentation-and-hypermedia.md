@@ -97,7 +97,7 @@ For all resources you must cover:
 
 ---
 
-review_system.yml in the review_system/doc folder.
+review_system.yml in the review_system/doc folder. https://github.com/hennaoj/Movie-Rating-System/blob/main/review_system/doc/review_system.yml
 
 ---
 

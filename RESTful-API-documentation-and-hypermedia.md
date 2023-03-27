@@ -62,7 +62,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+![](https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/state_diagram.png)
 
 ---
 
@@ -128,4 +128,4 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |Pylint and pytest fixes|Joona Meriläinen|1h| 
 |Hypermedia and code improvements|Joona Meriläinen|2h| 
 | Hypermedia implementation/testing, other small updates | Henna Ojala | 3h | 
-|||| 
+| State diagram | Henna Ojala | 0.5h | 

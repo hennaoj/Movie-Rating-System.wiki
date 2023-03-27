@@ -97,9 +97,7 @@ For all resources you must cover:
 
 ---
 
-
-:pencil2: <em>Put the link to your API documentation here</em>
-
+review_system.yml in the review_system/doc folder.
 
 ---
 

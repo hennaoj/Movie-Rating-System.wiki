@@ -126,6 +126,6 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Pylint and pytest fixes|Joona Meriläinen|1h| 
-|||| 
+|Hypermedia and code improvements|Joona Meriläinen|2h| 
 |||| 
 |||| 

@@ -129,4 +129,4 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |Hypermedia and code improvements|Joona Meriläinen|2h| 
 | Hypermedia implementation/testing, other small updates | Henna Ojala | 3h | 
 | State diagram | Henna Ojala | 0.5h | 
-| Pylint fixing, Yaml documentation | 4h | 
+| Pylint fixing, Yaml documentation | Joonas Sutinen | 4h | 

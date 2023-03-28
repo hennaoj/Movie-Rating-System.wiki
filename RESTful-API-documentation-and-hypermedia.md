@@ -115,7 +115,9 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+We implemented hypermedia for our API. It makes it easier for clients to discover and navigate through an API by providing links between resources.
+
+We used many standard realtions such as collection, item, etc. The custom ones should be very self explanatory since they sufficiently describe the relations.
 
 
 ---

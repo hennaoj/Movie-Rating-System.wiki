@@ -253,7 +253,7 @@ POST methods require an API key in the header of the request. This makes it so t
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Organizing project, creating resources | Henna Ojala | 2 h | 
-| Resource and json_schema implementation | Henna Ojala | 2.5 h | 
+| Resource and json_schema implementation | Henna Ojala | 3.5 h | 
 | Updating project and README | Joona Meriläinen | 1.5 h |
 | Refactored the app to "application factory"-type implementation, Implemented unit tests, general improvements/fixes for resource methods| Joonas Sutinen | 6 h |  
 | Testing and updating the wiki | Henna Ojala | 4 h |

@@ -62,7 +62,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-![](https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/state_diagram.png)
+![](https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/state_diagram_new.png)
 
 ---
 

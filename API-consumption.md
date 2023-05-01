@@ -59,7 +59,9 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+The client is a simple terminal application that demonstrates the use of the API. It also serves as an example implementation to help development of more extensive clients.
+
+The client allows the use of many major features of the API, including seeing all movies and genres in database, the information about a movie and  all reviews left for a movie. User can also search for a specific movie.
 
 ---
 

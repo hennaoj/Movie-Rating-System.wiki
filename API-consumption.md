@@ -73,7 +73,6 @@ The client allows the use of many major features of the API, including seeing al
 </summary>
 
 <bloquote>
-[[https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/client.drawio.png]]
 
 </bloquote>
 
@@ -82,7 +81,7 @@ The client allows the use of many major features of the API, including seeing al
 ---
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+[[https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/client_diagram.png]]
 
 ---
 
@@ -156,7 +155,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+[[https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/sc1.PNG]]
+[[https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/sc2.PNG]]
 
 ---
 

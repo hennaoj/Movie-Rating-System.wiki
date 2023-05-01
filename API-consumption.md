@@ -73,7 +73,7 @@ The client allows the use of many major features of the API, including seeing al
 </summary>
 
 <bloquote>
-![](https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/client.drawio.png)
+[[https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/client.drawio.png]]
 
 </bloquote>
 

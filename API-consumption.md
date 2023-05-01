@@ -73,7 +73,7 @@ The client allows the use of many major features of the API, including seeing al
 </summary>
 
 <bloquote>
-Provide a use case diagram of your application. For each case, specify which is the API resource/s that cover the given functionality
+![](https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/client.drawio.png)
 
 </bloquote>
 

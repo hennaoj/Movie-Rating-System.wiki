@@ -244,5 +244,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 | Client implementation, debugging | Henna Ojala | 5.5h | 
 | Testing and fixing | Joona Meriläinen | 1.5h | 
 | Updating wiki | Joona Meriläinen | 2.5h | 
+| User creation and review posting via client, edits to input checking | Joonas Sutinen | 4h | 
 |||| 
 |||| 

@@ -242,7 +242,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Client implementation, debugging | Henna Ojala | 5.5h | 
-|||| 
-|||| 
+| Testing and fixing | Joona Meriläinen | 1.5h | 
+| Updating wiki | Joona Meriläinen | 2.5h | 
 |||| 
 |||| 

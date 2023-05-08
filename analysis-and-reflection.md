@@ -74,8 +74,8 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
+The main lesson learnt was probably that we could have been a bit more organized and allocated more time to the project overall, as opposed to our style of working which was more focused on just getting things in time and not looking at the bigger picture as much. However, since we were on the same page about the grade we were aiming for and everyone was able to contribute pretty evenly to the project in the end, our approach we had worked fine within this course.
 
-:pencil2: *Write here your text*
 ---
 
 
@@ -115,13 +115,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Henna: I liked the intermediate meetings and having multiple deadlines, because for me personally those work a lot better than just having one final submission at the end. The only improvement I can come up with at the moment is that I feel like the course could have been slightly shorter, as in ending a few weeks earlier during April. This is just a personal preference though and applies to some other courses as well - had we implemented a third component etc. then probably the gap between the 4th and 5th deliverable wouldn't have felt too long.
+
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| Lessons learnt, course comments | Henna Ojala | 0.5h | 
 |||| 
 |||| 
 |||| 

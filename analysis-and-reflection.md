@@ -95,7 +95,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+More time should have been spent on the client to get a better graphical user interface. More time should have also been spent on a better implementation for user related functionality in the client, like modifying comments from the client and better user creation. Would have also been cool to implement some auxiliary service, for example some kind of recommendation system.
 
 ---
 
@@ -116,6 +116,8 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 Henna: I liked the intermediate meetings and having multiple deadlines, because for me personally those work a lot better than just having one final submission at the end. The only improvement I can come up with at the moment is that I feel like the course could have been slightly shorter, as in ending a few weeks earlier during April. This is just a personal preference though and applies to some other courses as well - had we implemented a third component etc. then probably the gap between the 4th and 5th deliverable wouldn't have felt too long.
+
+Joonas: Doing multiple deadlines made it easier to split the workload over a longer period of time. The exercises covered a lot and gave sufficient information to help with the actual project. I also think it would have been nice if the course ended a little bit earlier.
 
 ---
 

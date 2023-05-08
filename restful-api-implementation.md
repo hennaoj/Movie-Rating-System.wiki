@@ -62,7 +62,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 | ReviewItem       | "/api/movies/{movie}/reviews/{review}/" |      Individual review belonging to a certain movie              |  GET, DELETE  | x |
 | GenreCollection       | "/api/genres/" |       Collection of all genres in the database              | GET, POST | x |
 | GenreItem       | "/api/genres/{genre}/" |         Individual genre             | GET | x |
-
+| UserCollection       | "/api/users/" |         User Creation             | POST | x |
 ---
 
 ## Basic implementation

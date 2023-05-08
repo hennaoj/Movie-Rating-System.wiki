@@ -125,7 +125,7 @@ Joonas: Doing multiple deadlines made it easier to split the workload over a lon
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Lessons learnt, course comments | Henna Ojala | 0.5h | 
-|||| 
+| Comments about course, Comments about project| Joonas Sutinen| 1h | 
 |||| 
 |||| 
 |||| 

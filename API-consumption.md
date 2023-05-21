@@ -81,7 +81,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-[[https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/ClientDiagram.png]]
+[[https://github.com/hennaoj/Movie-Rating-System/blob/main/wiki_images/client_diagram2.png]]
 
 ---
 
